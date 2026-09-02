@@ -1,1 +1,1 @@
-files/*.rar filter=lfs diff=lfs merge=lfs -text
+﻿files/CorelDRAW Graphics Suite 2026 27.0.0.121.rar filter=lfs diff=lfs merge=lfs -text
